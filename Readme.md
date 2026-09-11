@@ -31,26 +31,30 @@ Download the latest release ZIP file from the [Releases page](https://github.com
 git clone https://github.com/pofa10/XDC_for_NotepadPP
 ```
 
-### 2. Locate Your Notepad++ User-Defined Languages Folder
+### 2. Import the UDL File
 
-The location depends on your Notepad++ installation (portable or standard).
+You can install the theme using either of the following methods:
 
-- Standard Installation: The folder is typically located at: `%APPDATA%\Notepad++\userDefineLangs` (You can paste this path into your Windows Explorer address bar).
+#### Option A: Direct GUI Import (Recommended)
+1. Open Notepad++.
+2. Go to menu: **Language** -> **User Defined Language** -> **Define your language...**
+3. Click the **Import...** button.
+4. Select `XDC_DarkTheme.xml` (for Dark Mode) or `XDC_LightTheme.xml` (for Light Mode) from the `UDLs/` folder.
+5. Restart Notepad++.
 
-- Portable Installation: The folder is typically located in the userDefineLangs subdirectory of the portable Notepad++ installation folder.
+#### Option B: Copy to `userDefineLangs` Folder
+The location depends on your Notepad++ installation:
+- **Standard Installation:** `%APPDATA%\Notepad++\userDefineLangs` (Paste this path into your Windows Explorer address bar).
+- **Portable Installation:** `userDefineLangs\` subdirectory inside your Notepad++ folder.
 
-### 3. Import the UDL File
+Copy `UDLs/XDC_DarkTheme.xml` and/or `UDLs/XDC_LightTheme.xml` into that folder and restart Notepad++.
 
-- Copy the theme files (e.g., XDC_Dark_Theme.xml and XDC_Light_Theme.xml) from the downloaded/cloned repository into the userDefineLangs folder you located in Step 2.
+### 3. Apply the Theme
 
-- Restart Notepad++.
+1. Open an XDC file (or open the included [`example.xdc`](./example.xdc) to test highlighting) in Notepad++.
+2. Go to the main menu: **Language** -> **User Defined Language** -> **XDC_DarkTheme** (or **XDC_LightTheme**).
 
-### 4. Apply the Theme
-
-- Open an XDC file (a file with the .xdc extension) in Notepad++.
-- Go to the main menu: Language -> User Defined Language -> (Your Theme Name - e.g., XDC Dark).
-
-> Note: You will need to manually select the appropriate theme (Dark or Light) based on your global Notepad++ color scheme (set in Settings -> Style Configurator).
+> **Note:** Select the theme that matches your global Notepad++ color scheme (configured under **Settings** -> **Style Configurator**).
 
 ## Support and Donate
 if you enjoy it or wanna help the author for more open-source projects, give it a ⭐️ and you can support them from here.

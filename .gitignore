@@ -1,0 +1,14 @@
+# Windows thumbnail cache & desktop ini
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS metadata
+.DS_Store
+
+# Editor directories & files
+.vscode/
+.idea/
+*.swp
+*.bak
+*~
