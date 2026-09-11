@@ -13,10 +13,10 @@ A custom User Defined Language (UDL) theme for **Notepad++** to provide proper s
 ## Screenshots
 
 * **Dark Theme**
-![XDC Dark Theme](./Pictures/DarkTheme.jpg)
+![XDC Dark Theme](https://raw.githubusercontent.com/pofa10/XDC_for_NotepadPP/refs/heads/master/Pictures/DarkTheme.jpg)
 
 * **Light Theme**
-![XDC Light Theme](./Pictures/LightTheme.jpg)
+![XDC Light Theme](https://raw.githubusercontent.com/pofa10/XDC_for_NotepadPP/refs/heads/master/Pictures/LightTheme.jpg)
 
 
 ##  Installation
